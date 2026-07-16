@@ -16,7 +16,7 @@
             <td width=50><center>No. HP
             <td width=200><center>Proses</td>
         <?php
-        require ("config/database.php"); // Memanggil file koneksi
+        require ("database.php"); // Memanggil file koneksi
         $sql="select * from pegawai";
         $hasil=mysqli_query($koneksi,$sql);
         $row=mysqli_fetch_row($hasil);
